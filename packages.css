@@ -1,0 +1,69 @@
+.ap{
+    display:flex;
+
+}
+
+.bp{
+    display: flex;
+}
+.cp{
+    display: flex;
+}
+.as:hover{
+    transform: scale(1.1);
+    transition: 2s;
+}
+.dp{
+    display: flex;
+}
+.letter{
+    padding-left: 15%;
+}
+.letter1{
+    padding-left: 29%;
+}
+.letter2{
+    padding-left: 26%;
+}
+.ss{
+    display: flex;
+}
+.ss1{
+    display: flex;
+}
+.ss2{
+    display: flex;
+}
+.ss3{
+    display: flex;
+}
+
+.letter3{
+    padding-left: 13%;
+}
+.letter4{
+    padding-left: 27%;
+}
+.letter5{
+    padding-left: 26%;
+}
+
+.letter6{
+    padding-left: 13%;
+}
+.letter7{
+    padding-left: 28%;
+}
+.letter8{
+    padding-left: 26%;
+}
+
+.letter9{
+    padding-left:-90%;
+}
+.letter10{
+    padding-left: 2%;
+}
+.letter11{
+    padding-left: 2%;
+}

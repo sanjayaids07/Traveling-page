@@ -1,0 +1,19 @@
+body{
+    background-image: url('photos/pileh-blue-lagoon-phi-phi-island-thailand.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    
+}
+li{
+    margin-right: 400px;
+    font-size: larger;
+    text-decoration: none;
+}
+.as{
+    display: flex;
+}
+.ff:hover{
+    color: aliceblue;
+}
+  
